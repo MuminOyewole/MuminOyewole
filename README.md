@@ -14,7 +14,7 @@ Welcome to my GitHub profile! I am a data analytics enthusiast, honing my skills
 
 ## About me
 
-I am a data analytics enthusiast focused on honing my skills in data analytics and building my career as a data analyst.
+I am a data analytics enthusiast, honing my skills in data analytics and building my career as a data analyst.
 
 ## Skills
 
@@ -45,3 +45,4 @@ Coming soon!
 
 - [GitHub](https://github.com/MuminOyewole)
 - [LinkedIn](https://www.linkedin.com/in/mutalib-mumin-60a11030/)
+- [Medium](https://medium.com/@mutalibmumin870)
