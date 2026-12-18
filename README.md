@@ -14,7 +14,7 @@ Welcome to my GitHub profile! I am a data analytics enthusiast, honing my skills
 
 ## About me
 
-I am a data analytics enthusiast, honing my skills in data analytics and building my career as a data analyst.
+ I'm passionate about transforming data into meaningful insights and using analytical approaches to solve real-world problems. I'm continuously developing my skills in data analytics, exploring new tools, and working on projects that turn raw data into valuable knowledge.
 
 ## Skills
 
